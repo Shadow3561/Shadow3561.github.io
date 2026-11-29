@@ -56,7 +56,7 @@ h1{text-wrap:balance;margin:26px auto 0;max-width:940px;font-size:clamp(40px,7vw
 
 /* Karten */
 .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;padding-bottom:64px}
-.app-card{--accent:var(--red);display:flex;flex-direction:column;padding:30px;border-radius:28px;background:#1d171b;border:1px solid #33262b;transition:transform .2s,border-color .2s}
+.app-card{position:relative;cursor:pointer;--accent:var(--red);display:flex;flex-direction:column;padding:30px;border-radius:28px;background:#1d171b;border:1px solid #33262b;transition:transform .2s,border-color .2s}
 .app-card.launchpad{--accent:var(--blue);background:#171a28;border-color:#262b44}
 .app-card.rastivo{--accent:var(--green);background:#14211f;border-color:#21403a}
 .app-card:hover{transform:translateY(-3px);border-color:var(--accent)}
@@ -70,6 +70,9 @@ h1{text-wrap:balance;margin:26px auto 0;max-width:940px;font-size:clamp(40px,7vw
 .feature-list li::before{content:"✓";color:var(--accent);font-weight:700}
 .badge{align-self:flex-start;margin-top:18px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);font-size:13px;font-weight:600;color:#e8e8f0}
 .card-action{margin-top:auto;padding-top:24px;font-weight:600;color:var(--accent)}
+.card-action::after{content:"";position:absolute;inset:0;border-radius:28px}
+.card-action:focus-visible{outline:none}
+.app-card:has(.card-action:focus-visible){outline:2px solid var(--accent);outline-offset:3px}
 .card-spacer{margin-top:18px;min-height:0}
 
 /* Unterschiede */
