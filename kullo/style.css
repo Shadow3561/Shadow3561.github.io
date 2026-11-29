@@ -1,0 +1,24 @@
+:root{color-scheme:light;--bg:#f4f6ff;--paper:#ffffff;--ink:#1b1f3b;--muted:#5a6080;--blue:#2f5bea;--blue2:#2140c4;--sun:#ffd23f;--coral:#ff5a5f;--line:rgba(27,31,59,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Rounded","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--blue2)}
+.wrap{width:min(960px,calc(100% - 40px));margin-inline:auto}
+header{background:linear-gradient(180deg,#4f7bff,var(--blue2));color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 0}
+.brand{display:inline-flex;align-items:center;gap:11px;color:#fff;font-weight:800;text-decoration:none;font-size:19px}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{color:rgba(255,255,255,.85);font-size:14px;text-decoration:none}nav a:hover{color:#fff}
+main{padding:48px 0 64px}
+h1{margin:0 0 12px;font-size:clamp(32px,6vw,50px);line-height:1.08;letter-spacing:-.03em}
+h2{margin:40px 0 10px;font-size:22px;letter-spacing:-.02em}
+p,li{color:#363b5c}p{margin:10px 0}ul{padding-left:22px}
+.lead{font-size:19px;color:var(--muted);max-width:46rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px 22px;margin:14px 0}
+.legal{max-width:46rem}
+.hero{display:grid;grid-template-columns:1fr 160px;gap:32px;align-items:center}
+.hero img{width:160px;height:160px;border-radius:36px;box-shadow:0 18px 40px rgba(33,64,196,.3)}
+.pill{display:inline-block;background:var(--sun);color:var(--ink);font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+.footer-row{display:flex;flex-wrap:wrap;gap:8px 20px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.hero img{width:120px;height:120px;border-radius:28px;order:-1}}
